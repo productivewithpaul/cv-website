@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ndubisi Paul Edmund Omasirichukwu">
+    <meta name="description" content="My personal CV website showcasing my education, skills and frontend development journey.">
+    <title>Paul Edmund | Personal CV</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/jpeg" href="../images/favicon.jpg">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <p>Thank you for visiting my personal CV website. You can use the form below to send a message or inquiry.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="./education.html">Education</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="../index.html#skills">Technical skill</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Get in Touch</h2>
+            <p>I welcome messages about technology, learning opportunities, collaboration and software development.</p>
+        </section>
+
+            <form action="https://httpbin.org/post" method="post">
+                <fieldset class="contact-form">
+                 <legend>Contact Information</legend>
+                    <p>
+                        <label for="fullname">Fullname: </label>
+                        <input type="text" id="fullname" name="fullname" required placeholder="john doe"> 
+                    </p>
+
+                    <p>
+                        <label for="email">Email: </label>
+                        <input type="email" id="email" name="email" required placeholder="johndoe001@gmail.com">
+                    </p>
+
+
+                    <p>
+                        <label for="subject">Subject:</label>
+                        <select name="subject" id="subject">
+                            <option value="">select a subject</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Collaboration">Collaboration</option>
+                            <option value="Others">Others</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message: </label>
+                        <textarea name="message" id="message" rows="6" required></textarea>
+                    </p>
+
+                    <button type="submit">Submit</button>
+                </fieldset>
+
+            </form>
+    
+    </main>
+
+    <footer>
+        <h3>© 2026 Paul Edmund. All rights reserved.</h3>
+    </footer>
+</body>
+</html>
