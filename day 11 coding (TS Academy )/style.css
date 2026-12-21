@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f4f7fb;
+    padding: 30px;
+    border: 2px solid black;
+}
+
+/* CONTAINER */
+.box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+
+/* EXPERIMENT 1: SPECIFICITY */
+.heading {
+    color: purple !important;
+}
+
+.heading {
+    color: darkorange;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+h1 {
+    color: blue;
+}
