@@ -1,4 +1,6 @@
-
+*{
+    box-sizing: border-box;
+}
     
 /* GENERAL PAGE STYLING */
 
@@ -73,12 +75,15 @@ nav a {
 }
 
 
+
 /* CLASS SELECTOR */
 .card {
     background-color: white;
-    padding: 20px;
-    margin: 20px;
+    padding: 24px;
+    margin: 20px auto;
     border-radius: 8px;
+    max-width: 1100px;
+
 }
 
 #main-education{
@@ -90,7 +95,7 @@ nav a {
     border: 1px solid #cbd5e1;
     border-radius: 8px;
     padding: 25px;
-    margin: 20px;
+    margin: 0;
 }
 
 .contact-form legend {
@@ -112,7 +117,7 @@ nav a {
     background-color: #f8fafc;
     font-family: inherit;
     font-size: 15px;
-    box-sizing: border-box;
+    box-sizing: inherit;
 }
 
 /* FOCUS EFFECT */
