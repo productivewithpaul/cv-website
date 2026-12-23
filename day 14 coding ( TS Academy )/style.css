@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+}
+
+.box{
+    width: 150px;
+    height: 80px;
+    background-color: rgba(155, 49, 123, 0.5);
+    margin: 10px;
+    padding: 30px;
+    display: inline-block;
+    position: static;
+}
+
+#box-two{
+   position: relative; 
+   top: 30px;
+   left: 40px;
+}
+
+nav {
+    background-color: rgb(18, 59, 99);
+    padding: 10px;
+    margin: 25px 0 25px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;  
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+/* DESCENDANT SELECTOR */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.card{
+    position: relative;
+    border: 1px groove black;
+}
+
+.card svg{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.back-to-top{
+    position: fixed;
+    bottom: 50px;
+    right:50px;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    border: 2px solid rgba(0, 0, 255, 0.568);
+    background-color: rgb(0, 68, 255);
+    padding: 20px 30px;
+    border-radius: 20px;
+    z-index: 10;
+}
+
+
+.overlap-box {
+    width: 150px;
+    height: 150px;
+    position: relative;
+}
+
+.box-a {
+    background-color: blue;
+    z-index: 1;
+}
+
+.box-b {
+    background-color: rgba(255, 0, 0, 0.404);
+    z-index: 2;
+    top: -50px;
+    left: 50px;
+}
+
+.box-c{
+    background-color: rgba(137, 43, 226, 0.678);
+}
