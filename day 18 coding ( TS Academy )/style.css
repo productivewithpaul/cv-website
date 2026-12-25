@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /* :root selects the root element of the HTML document.
+       We use it to define CSS variables (custom properties) in one central place.
+       This makes it easier to reuse and update colours, fonts and other values
+       throughout the stylesheet without repeating the same values. */
+
+    --primary: #1758b7;
+    /* Stores the main blue colour used by important elements
+       such as the header and gallery button.
+       We can access this colour anywhere in the CSS using var(--primary). */
+
+    --accent: #ffd52e;
+    /* Stores an additional highlight colour.
+       It can be used to draw attention to important elements,
+       such as the outline around a button when it receives keyboard focus. */
+
+    --text: #1a1a1a;
+    /* Stores the main text colour used throughout the webpage.
+       Using a variable allows us to change the general text colour
+       from one place instead of searching through the entire stylesheet. */
+
+    --background: #f4f7fb;
+    /* Stores the main background colour of the webpage.
+       We can reuse it on the body or other sections that need the same background. */
+
+    --font-main: Arial, sans-serif;
+    /* Stores the main font family for the webpage.
+       Arial is the preferred font, while sans-serif is the fallback
+       in case Arial is unavailable on the user's device. */
+}
+
+body {
+    margin: 0;
+
+    /* var(--font-main) retrieves the font value stored in :root.
+       This allows the body to use our centrally defined font
+       instead of writing the font family directly here. */
+    font-family: var(--font-main);
+
+    /* var(--background) retrieves the background colour stored in :root.
+       If we change --background in :root, the body's background changes automatically. */
+    background-color: var(--background);
+
+    /* var(--text) retrieves the main text colour stored in :root.
+       This sets the default text colour for content inside the body,
+       unless another element has its own colour declaration. */
+    color: var(--text);
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+
+    /* Retrieves the primary blue colour stored in :root.
+       This keeps the header's colour consistent with other elements
+       that use the same primary colour. */
+    background-color: var(--primary);
+
+    color: white;
+}
+
+.gallery-button {
+    /* Retrieves the primary colour from :root for the button background. */
+    background-color: var(--primary);
+
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.gallery-button:hover {
+    background-color: #0b2a6b;
+    transform: translateY(-2px);
+}
+
+.gallery-button:active {
+    transform: scale(0.97);
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr;
+    /*grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+    /* auto-fit creates as many columns that would take a minimum width of 220px and fit its container, if shared and not available spaces to contain each column, (1fr) take the next line available while sharing equal space */
+    gap: 16px;
+    padding: 20px;
+}
+
+.gallery img{
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+   /* helps the image from distortion*/
+   border-radius: 10px;
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.gallery img:active {
+    transform: scale(0.98);
+}
+
+.featured{
+    grid-column: span 1;
+}
+
+/* @media (max-width: 500px) { */
+    /* when the screen is 500px below reduce the class .featured from having span 2 to 1 */
+    /* .featured {
+        grid-column: span 1;
+    } */
+/* } */
+
+@media (min-width: 768px) {
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media(min-width: 1024px){
+    .gallery{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
