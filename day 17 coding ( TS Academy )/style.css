@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background-color: #1e293b;
+    color: white;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: 1fr;
+    /*grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); */
+    /* auto-fit creates as many columns that would take a minimum width of 220px and fit its container, if shared and not available spaces to contain each column, (1fr) take the next line available while sharing equal space */
+    gap: 16px;
+    padding: 20px;
+}
+
+.gallery img{
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+   /* helps the image from distortion*/
+   border-radius: 10px;
+}
+
+.featured{
+    grid-column: span 1;
+}
+
+/* @media (max-width: 500px) { */
+    /* when the screen is 500px below reduce the class .featured from having span 2 to 1 */
+    /* .featured {
+        grid-column: span 1;
+    } */
+/* } */
+
+@media (min-width: 768px) {
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media(min-width: 1024px){
+    .gallery{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
